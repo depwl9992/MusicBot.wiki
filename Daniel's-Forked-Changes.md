@@ -35,6 +35,6 @@ My plan is to replace this with direct API calls to Last.fm.
 * All users that are 1) in the Music channel and 2) have generated an API token will have the playing track scrobbled to their account.
 
 ## Miscellaneous Changes
-### **`+np`**
+### **`!np`**
 - now displays entry URL (which in Discord expands to a pretty little playable control box for Youtube videos).
 - displays percentage of the song elapsed. This is in preparation for Last.FM scrobbling.
