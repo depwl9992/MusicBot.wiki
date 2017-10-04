@@ -1,1 +1,5 @@
-Welcome to the MusicBot wiki!
+As a "disclaimer" or at least some sort of note to future generations of MusicBot enthusiasts: this is obviously a fork of the original(ish) [MusicBot from Just-Some-Bots](https://github.com/Just-Some-Bots/MusicBot). Even when installing the bot, I was confused by numerous inconsistencies, why we spent so much time beating our heads over pip libraries when the original dev said, "I have no idea why we need these composer requirements, but we'll include them anyway," that sort of thing. Plus, when the only in-code comments consist mainly of cussing out dependencies, I figured I might as well work on making a version that was a little more robust in telling us what is actually going on.
+
+Once I got things working from what a Minecrafter might call the "vanilla" version, I decided also to try patching in some extra features that I thought would be useful to my install. And it's turned out that writing them in is quite fun!
+
+Take a look at [[Daniel's Forked Changes]] to see the complete list of a few things I've added to this fork. I'm working on ironing out bugs that I've been finding (and introducing, of course). If any occur, do feel free to do file an issue here and I'll look into it.
