@@ -40,5 +40,5 @@ My plan is to replace this with direct API calls to Last.fm.
 - displays percentage of the song elapsed. This is in preparation for Last.FM scrobbling.
 
 ## Fixes
-* Bring in [@pkajan](https://github.com/pkajan)'s fix for [Bug #1360](https://github.com/Just-Some-Bots/MusicBot/issues/1360)
+* Bring in [@pkajan](https://github.com/pkajan)'s [fix](https://github.com/pkajan/MusicBot/commit/a4b7f0744fbad8368ab02a5b74b111c2ab5b90d9) for [Bug #1360](https://github.com/Just-Some-Bots/MusicBot/issues/1360)
 * Comment out nonsense `raise ValueError()` in `player.py` `resume()`.
