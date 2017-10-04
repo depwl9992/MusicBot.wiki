@@ -38,3 +38,7 @@ My plan is to replace this with direct API calls to Last.fm.
 ### **`!np`**
 - now displays entry URL (which in Discord expands to a pretty little playable control box for Youtube videos).
 - displays percentage of the song elapsed. This is in preparation for Last.FM scrobbling.
+
+## Fixes
+* Bring in [@pkajan](https://github.com/pkajan)'s fix for [Bug #1360](https://github.com/Just-Some-Bots/MusicBot/issues/1360)
+* Comment out nonsense `raise ValueError()` in `player.py` `resume()`.
