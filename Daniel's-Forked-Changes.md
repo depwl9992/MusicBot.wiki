@@ -13,6 +13,7 @@ I've begun working on a separate module called `achaea.py`. This is intended to 
 - Show current list of players logged in.
 ### **`!ahonours <name>`** 
 - Show character information for a specific player. Also provides a link to their official character page.
+- This also downloads a character's "[banner](https://www.achaea.com/news/?game=Achaea&section=announce&number=4090)" as audio_cache/banner.png, then upload into the Discord chat before sending the text-based version.
 
 ## Autoplaylist Manipulation (APL)
 Picking up where the MusicBot author left off, I've worked in my own version of a playlist selection and manipulation system. At this point, config/autoplaylist.txt can be rebuilt from a list of text files in config/pls/, and each of these can be invoked as the current "autoplaylist" which filters the selection of random songs played when nothing is queued.
