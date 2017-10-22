@@ -10,9 +10,9 @@
 ## Achaean API
 I've begun working on a separate module called `achaea.py`. This is intended to make REST API calls to [Achaea's](http://www.achaea.com) [Symfony engine](https://www.achaea.com/api/). The resulting json data is subsequently formatted and dumped into the Discord channel from which the MusicBot is controlled.
 ### **`!awho`**
-- Show current list of players logged in.
+- Show [current list of players logged in](https://www.achaea.com/api/characters.json).
 ### **`!ahonours <name>`** 
-- Show character information for a specific player. Also provides a link to their official character page.
+- Show character information for [a specific player](https://www.achaea.com/api/characters/samakhulis.json). Also provides a link to their official character page.
 - This also downloads a character's "[banner](https://www.achaea.com/news/?game=Achaea&section=announce&number=4090)" as audio_cache/banner.png, then upload into the Discord chat before sending the text-based version.
 
 ## Autoplaylist Manipulation (APL)
